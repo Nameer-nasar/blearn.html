@@ -1,0 +1,12 @@
+h1{
+    color: rgb(184, 95, 22);
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; 
+}
+#name{
+    color: rgb(31, 202, 54);
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.place{
+    color:hwb(58 3% 12%);
+    font-weight: 100;
+}
